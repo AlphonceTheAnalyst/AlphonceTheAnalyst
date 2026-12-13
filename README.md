@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Alphonce Assenga
+# Hi there! I'm Alphonce Assenga
 
 ### Aspiring Data Scientist | Data Analysis Enthusiast
 
@@ -8,7 +8,7 @@ I'm an undergraduate Data Science student at the Eastern Africa Statistical Trai
 
 I'm passionate about using data, statistics and programming to understand real-world problems and generate meaningful insights.
 
-### 🛠️ Technical Skills
+###  Technical Skills
 
 - Python (Beginner)
 - Microsoft Excel
@@ -16,7 +16,7 @@ I'm passionate about using data, statistics and programming to understand real-w
 - C++
 - Data Analysis
 
-### 📚 Currently Learning
+###  Currently Learning
 
 - Python for Data Science
 - Pandas and NumPy
@@ -24,20 +24,20 @@ I'm passionate about using data, statistics and programming to understand real-w
 - Data Visualization
 - SQL
 
-### 🚀 Projects
+###  Projects
 
 I'm currently building my Data Science portfolio through practical projects.
 
 More projects coming soon!
 
-### 🎯 Career Interests
+###  Career Interests
 
 - Data Analysis
 - Data Science
 - Statistical Analysis
 - Business Intelligence
 
-### 📍 Location
+###  Location
 
 Dar es Salaam, Tanzania
 
